@@ -1,0 +1,1 @@
+# Please go to my [Beat Saber Program Wiki](https://github.com/ComputerElite/wiki/wiki/Beat-Saber-Main)
